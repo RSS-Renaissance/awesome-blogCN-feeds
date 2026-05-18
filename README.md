@@ -61,6 +61,7 @@
 [This Cute World](https://thiscute.world/) | <https://thiscute.world/index.xml>
 [欧雷流](https://ourai.ws/) | <https://ourai.ws/atom.xml>
 [贤民的博客](https://www.xianmin.org/) | <https://www.xianmin.org/index.xml>
+[翔宇工作流](https://xiangyugongzuoliu.com/) | <https://xiangyugongzuoliu.com/latest/rss/>
 
 ## 非计算机相关的独立博客
 博客地址 | RSS地址
