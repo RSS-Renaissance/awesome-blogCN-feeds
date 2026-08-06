@@ -95,5 +95,7 @@
 [Jarodise – 数字游民部落 – A Chinese Digital Nomad Blog](https://jarodise.com/) | <	https://jarodise.com/feed/>
 [林林杂语](https://linlinzzo.top/) | <	https://linlinzzo.top/feed/>
 
+[捻墨运营笔记](https://dyy.nianmo.top) | <https://dyy.nianmo.top/rss.xml>
+
 ## 感谢
 这个项目的初始版本克隆自[中文 iOS/Mac 开发博客列表](https://github.com/tangqiaoboy/iOSBlogCN) ，它的建立离不开前辈们的工作，在此表示感谢。
