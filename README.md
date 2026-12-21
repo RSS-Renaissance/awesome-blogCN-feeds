@@ -61,6 +61,7 @@
 [This Cute World](https://thiscute.world/) | <https://thiscute.world/index.xml>
 [欧雷流](https://ourai.ws/) | <https://ourai.ws/atom.xml>
 [贤民的博客](https://www.xianmin.org/) | <https://www.xianmin.org/index.xml>
+[L-Tomato 逻辑实验室：技术、AI、电商运营与数字生活](https://www.ltomato.com/) | <https://www.ltomato.com/feed.xml>
 
 ## 非计算机相关的独立博客
 博客地址 | RSS地址
