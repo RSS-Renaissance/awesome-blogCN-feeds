@@ -40,6 +40,7 @@
 <outline text="This Cute World" title="This Cute World" type="rss" xmlUrl="https://thiscute.world/index.xml" htmlUrl="https://thiscute.world/"/>
 <outline text="欧雷流" title="欧雷流" type="rss" xmlUrl="https://ourai.ws/atom.xml" htmlUrl="https://ourai.ws/"/>
 <outline text="贤民的博客" title="贤民的博客" type="rss" xmlUrl="https://www.xianmin.org/index.xml" htmlUrl="https://www.xianmin.org/"/>
+<outline text="L-Tomato 逻辑实验室：技术、AI、电商运营与数字生活" title="L-Tomato 逻辑实验室：技术、AI、电商运营与数字生活" type="rss" xmlUrl="https://www.ltomato.com/feed.xml" htmlUrl="https://www.ltomato.com/"/>
 <outline text="宇宙的心弦 - 细推物理须行乐 何用浮名绊此身" title="宇宙的心弦 - 细推物理须行乐 何用浮名绊此身" type="rss" xmlUrl="https://www.physixfan.com/feed/" htmlUrl="https://www.physixfan.com/"/>
 <outline text="智识@IdeoBook™" title="智识@IdeoBook™" type="rss" xmlUrl="http://www.ideobook.com/feed/" htmlUrl="http://www.ideobook.com/"/>
 <outline text="Beyond the Void" title="Beyond the Void" type="rss" xmlUrl="http://www.byvoid.com/blog/feed/" htmlUrl="http://www.byvoid.com/"/>
@@ -68,4 +69,5 @@
 <outline text="Neverland – Wherefore art thou?" title="Neverland – Wherefore art thou?" type="rss" xmlUrl="https://type.cyhsu.xyz/feed/" htmlUrl="https://type.cyhsu.xyz/"/>
 <outline text="杨钦元 - 博客" title="杨钦元 - 博客" type="rss" xmlUrl="http://yangqinyuan.com/feed.xml" htmlUrl="http://yangqinyuan.com/"/>
 <outline text="Jarodise – 数字游民部落 – A Chinese Digital Nomad Blog" title="Jarodise – 数字游民部落 – A Chinese Digital Nomad Blog" type="rss" xmlUrl="	https://jarodise.com/feed/" htmlUrl="https://jarodise.com/"/>
-<outline text="林林杂语" title="林林杂语" type="rss" xmlUrl="	https://linlinzzo.top/feed/" htmlUrl="https://linlinzzo.top/"/></outline></body></opml>
+<outline text="林林杂语" title="林林杂语" type="rss" xmlUrl="	https://linlinzzo.top/feed/" htmlUrl="https://linlinzzo.top/"/>
+</outline></body></opml>
