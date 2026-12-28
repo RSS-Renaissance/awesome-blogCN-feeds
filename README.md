@@ -20,6 +20,7 @@
 ## 计算机相关内容占多数的独立博客
 博客地址 | RSS地址
 ----- | -----
+[dpeakm (DiMing)](https://dpeakm.com) | <https://dpeakm.com/rss.xml>
 [OneV's Den](http://onevcat.com) | <http://onevcat.com/atom.xml>
 [Limboy 无网不剩](https://limboy.me/) | <https://feeds.feedburner.com/lzyy>
 [唐巧的技术博客](https://blog.devtang.com) | <http://blog.devtang.com/atom.xml>
