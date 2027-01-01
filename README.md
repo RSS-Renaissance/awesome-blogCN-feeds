@@ -62,6 +62,8 @@
 [欧雷流](https://ourai.ws/) | <https://ourai.ws/atom.xml>
 [贤民的博客](https://www.xianmin.org/) | <https://www.xianmin.org/index.xml>
 
+[星夥缘 · AI落地前线](https://www.gaoqiangq.cn) | <https://www.gaoqiangq.cn/feed.xml>
+
 ## 非计算机相关的独立博客
 博客地址 | RSS地址
 ----- | -----
